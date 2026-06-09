@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>FitUnity - Dashboard</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="../../assets/styles/dashboard/index.css">
+  <script> 
+    if (localStorage.getItem("fitunity_theme") === "dark") {document.documentElement.classList.add("dark-theme") } 
+  </script>
+</head>
+<body>
+
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <nav class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <button class="menu-toggle close-btn" id="closeBtn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+          <path d="M0 0h24v24H0z" fill="none" />
+          <path fill="currentColor" d="m12 13.4l-4.9 4.9q-.275.275-.7.275t-.7-.275t-.275-.7t.275-.7l4.9-4.9l-4.9-4.9q-.275-.275-.275-.7t.275-.7t.7-.275t.7.275l4.9 4.9l4.9-4.9q.275-.275.7-.275t.7.275t.275.7t-.275.7L13.4 12l4.9 4.9q.275.275.275.7t-.275.7t-.7.275t-.7-.275z" />
+        </svg>
+      </button>
+    </div>
+    <ul class="nav-links">
+      <li class="active"><a href="home.html"><i class="fa-solid fa-house"></i> Home</a></li>
+      <li><a href="challenges.html"><i class="fa-solid fa-bullseye"></i> Challenge</a></li>
+      <li><a href="workout.html"><i class="fa-solid fa-dumbbell"></i> Workout</a></li>
+      <li><a href="shop.html"><i class="fa-solid fa-bag-shopping"></i> Shop</a></li>
+      <li><a href="profile.html"><i class="fa-solid fa-user"></i> Profile</a></li>
+    </ul>
+  </nav>
+
+  <main class="main-content">
+    
+    <div class="top-header">
+      <button class="menu-toggle open-btn" id="openBtn">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      
+      <svg class="header-wave" viewBox="0 0 1440 320" preserveAspectRatio="none">
+        <path fill="#ffffff" fill-opacity="1" d="M0,224L80,213.3C160,203,320,181,480,181.3C640,181,800,203,960,197.3C1120,192,1280,160,1360,144L1440,128L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,800,320L0,320Z"></path>
+      </svg>
+    </div>
+
+    <div class="content-container">
+      
+<div class="greeting-section">
+        <div class="greeting-text">
+          <h1 id="userGreeting">Hi, User!</h1>
+          <p>Let's crush your goals today!</p>
+        </div>
+        <a href="subscription.html" class="crown-icon">
+          <i class="fa-solid fa-crown"></i>
+        </a>
+      </div>
+
+      <div class="stats-row">
+        <div class="level-card">
+          <div class="level-info">
+            <strong>Level 5</strong> <span>Healthy Starter</span>
+          </div>
+          <div class="progress-bar-container">
+            <div class="progress-bar" style="width: 50%;"></div>
+          </div>
+          <div class="xp-text">50/100 XP</div>
+        </div>
+        
+        <div class="streak-card">
+          <div class="streak-info">
+            <strong>7 Days</strong>
+            <span>Streak</span>
+          </div>
+          <div class="fire-icon">🔥</div>
+        </div>
+      </div>
+
+      <div class="challenge-card daily">
+        <div class="card-header">
+          <h3>Daily Challenge</h3>
+          <span class="time-left" id="daily-timer">20h 10m 00s</span>
+        </div>
+        <div class="card-body">
+          <div class="card-icon"><i class="fa-solid fa-clipboard-list"></i></div>
+          <div class="card-details">
+            <h4>Complete 10 Squats</h4>
+            <p>Do 10 squats to earn your reward!</p>
+            <div class="challenge-progress">
+              <span>0/10</span>
+              <div class="mini-progress"><div class="fill" style="width: 0%;"></div></div>
+              <span class="xp-reward"><i class="fa-solid fa-bolt"></i> +30 XP</span>
+            </div>
+          </div>
+          <a href="challenges.html" class="btn-start">Start</a>
+        </div>
+      </div>
+
+      <div class="challenge-card weekly">
+        <div class="card-header">
+          <h3>Weekly Challenge</h3>
+          <span class="time-left">6 days</span>
+        </div>
+        <div class="card-body">
+          <div class="card-icon"><i class="fa-solid fa-trophy"></i></div>
+          <div class="card-details">
+            <h4>Complete 3 Daily Challenges</h4>
+            <p>Do Daily Challenges for 3 days!</p>
+          </div>
+          <a href="challenges.html#weekly" class="btn-start">Start</a>
+        </div>
+      </div>
+
+      <div class="bottom-grid">
+        
+        <div class="progress-week">
+          <h3><i class="fa-solid fa-layer-group"></i> Your Progress This Week</h3>
+          <div class="progress-list">
+            <div class="progress-item">
+              <div class="icon-circle blue"><i class="fa-solid fa-hand-fist"></i></div>
+              <strong>3</strong> <span>Workouts Completed</span>
+            </div>
+            <div class="progress-item">
+              <div class="icon-circle yellow"><i class="fa-solid fa-star"></i></div>
+              <strong>80</strong> <span>XP Earned</span>
+            </div>
+            <div class="progress-item">
+              <div class="icon-circle teal"><i class="fa-solid fa-check-double"></i></div>
+              <strong>2</strong> <span>Challenges Completed</span>
+            </div>
+          </div>
+          <a href="challenges.html" class="see-more">See more</a>
+        </div>
+
+        <div class="workout-recs">
+          <h3><i class="fa-solid fa-star"></i> Workout Recommendation</h3>
+          <div class="rec-list">
+            <div class="rec-item">
+              <span>Basic push up</span>
+              <span class="badge beginner">Beginner</span>
+              <button class="btn-play"><i class="fa-solid fa-play"></i></button>
+            </div>
+            <div class="rec-item">
+              <span>Basic sit up</span>
+              <span class="badge beginner">Beginner</span>
+              <button class="btn-play"><i class="fa-solid fa-play"></i></button>
+            </div>
+            <div class="rec-item">
+              <span>Knee raises</span>
+              <span class="badge beginner">Beginner</span>
+              <button class="btn-play"><i class="fa-solid fa-play"></i></button>
+            </div>
+            <div class="rec-item">
+              <span>Plank</span>
+              <span class="badge beginner">Beginner</span>
+              <button class="btn-play"><i class="fa-solid fa-play"></i></button>
+            </div>
+            <div class="rec-item">
+              <span>Squat</span>
+              <span class="badge beginner">Beginner</span>
+              <button class="btn-play"><i class="fa-solid fa-play"></i></button>
+            </div>
+            <div class="rec-item">
+              <span>Basic pull up</span>
+              <span class="badge intermediate">Intermediate</span>
+              <button class="btn-play"><i class="fa-solid fa-play"></i></button>
+            </div>
+          </div>
+          <a href="workout.html" class="see-more">See more</a>
+        </div>
+      </div>
+
+      <div class="daily-reminder">
+        <div class="reminder-icon"><i class="fa-solid fa-bottle-water"></i></div>
+        <div class="reminder-text">
+          <h4>Daily Reminder</h4>
+          <p>A quick sip won't hurt.<br>Drink water before your body complains.</p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="../../components/dashboard/home.js"></script>
+</body>
+</html>

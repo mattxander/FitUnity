@@ -1,0 +1,254 @@
+/* --- Global Initializations --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+.forgot-container {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  position: relative;
+}
+
+/* --- Left Accent Split Pane --- */
+.branding-side {
+  flex: 1.1;
+  background-color: #009bb4; 
+  position: relative;
+  display: flex;
+  align-items: flex-start; 
+  justify-content: flex-start;
+  padding-left: 10%;
+  padding-top: 130px;
+  z-index: 1;
+}
+
+.title-wrapper h1 {
+  font-size: 4.2rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.2;
+  position: relative;
+  z-index: 5;
+  letter-spacing: -1px;
+}
+
+.left-wave-divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: -150px;
+  width: 300px;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.left-wave-divider svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* --- Right Side Pane --- */
+.form-side {
+  flex: 0.9;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  padding: 40px;
+  position: relative;
+  z-index: 3;
+}
+
+.form-wrapper {
+  width: 100%;
+  max-width: 440px;
+  display: flex;
+  flex-direction: column;
+}
+
+.forgot-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.welcome-heading {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 5px;
+  line-height: 1.4;
+}
+
+/* Input Fields Styles */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-group label, .dob-section label, .gender-section label {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 0.9rem;
+  font-family: inherit;
+  background-color: #f0f0f2;
+  border: 1px solid #d0d4d9;
+  border-radius: 8px;
+  color: #333333;
+  transition: all 0.2s ease;
+}
+
+.input-group input:focus, .dob-box input:focus {
+  outline: none;
+  border-color: #009bb4;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(0, 155, 180, 0.15);
+}
+
+/* Date of Birth Grid */
+.dob-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dob-grid {
+  display: flex;
+  gap: 15px;
+}
+
+.dob-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  flex: 1;
+}
+
+.dob-box span {
+  font-size: 0.75rem;
+  color: #666666;
+}
+
+.dob-box input {
+  width: 100%;
+  padding: 10px;
+  text-align: center;
+  font-size: 0.9rem;
+  background-color: #f0f0f2;
+  border: 1px solid #d0d4d9;
+  border-radius: 8px;
+  font-family: inherit;
+  transition: all 0.2s ease;
+}
+
+/* Gender Card Grid */
+.gender-options {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 10px;
+}
+
+.gender-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.gender-icon {
+  width: 65px;
+  height: 65px;
+  border: 3px solid #009bb4;
+  border-radius: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  background-color: #ffffff;
+  transition: all 0.2s ease;
+}
+
+.gender-icon.male { color: #009bb4; }
+.gender-icon.female { color: #e83e8c; border-color: #e83e8c; }
+
+.gender-card span {
+  font-size: 0.8rem;
+  color: #666666;
+  font-weight: 500;
+}
+
+/* Active State Gender Selector */
+.gender-card.selected .gender-icon.male {
+  background-color: #009bb4;
+  color: #ffffff;
+  box-shadow: 0 0 12px rgba(0, 155, 180, 0.4);
+}
+
+.gender-card.selected .gender-icon.female {
+  background-color: #e83e8c;
+  color: #ffffff;
+  box-shadow: 0 0 12px rgba(232, 62, 140, 0.4);
+}
+
+.gender-card.selected span {
+  color: #000000;
+  font-weight: 600;
+}
+
+/* Action Button */
+.action-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.btn-submit {
+  width: 55%;
+  padding: 12px 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(to right, #00b4cc, #004d61);
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-submit:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 77, 97, 0.25);
+}
+
+/* Responsive Setting */
+@media (max-width: 960px) {
+  .forgot-container { flex-direction: column; }
+  .branding-side { flex: 0.3; padding: 40px 20px; justify-content: center; }
+  .title-wrapper h1 { font-size: 2.5rem; text-align: center; }
+  .left-wave-divider { display: none; }
+  .form-side { flex: 1; padding: 40px 20px; }
+}

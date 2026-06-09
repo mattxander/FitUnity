@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitUnity - Verification Code</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/styles/auth/verification.css">
+</head>
+<body>
+
+  <main class="verification-container">
+    
+    <section class="branding-side">
+      <div class="title-wrapper">
+        <h1>Verification<br>Code</h1>
+      </div>
+      
+      <div class="left-wave-divider">
+        <svg viewBox="0 0 200 1000" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M200,0 C90,150 240,350 90,600 C25,730 160,900 50,1000 L0,1000 L0,0 Z" fill="#0c3643" opacity="0.9"></path>
+          <path d="M165,0 C65,150 205,350 65,600 C5,720 130,900 25,1000 L0,1000 L0,0 Z" fill="#009bb4"></path>
+        </svg>
+      </div>
+    </section>
+
+    <section class="form-side">
+      <div class="form-wrapper">
+        
+        <form action="#" method="POST" class="verification-form" id="verificationForm">
+          
+          <div class="code-card-box">
+            <label>Enter your code</label>
+            <div class="otp-input-wrapper">
+              <input type="text" maxlength="1" class="otp-input" pattern="\d*" inputmode="numeric">
+              <input type="text" maxlength="1" class="otp-input" pattern="\d*" inputmode="numeric">
+              <input type="text" maxlength="1" class="otp-input" pattern="\d*" inputmode="numeric">
+              <input type="text" maxlength="1" class="otp-input" pattern="\d*" inputmode="numeric">
+              <input type="text" maxlength="1" class="otp-input" pattern="\d*" inputmode="numeric">
+            </div>
+          </div>
+
+          <div class="action-container">
+            <button type="submit" class="btn-submit" href="set-password.html">Continue</button>
+            
+            <div class="helper-links">
+              <p>Didn't get your code? <a href="#" class="resend-link">Resend</a></p>
+              <a href="forgot-password.html" class="back-link">Back</a>
+            </div>
+          </div>
+
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script src="../../components/auth/verification.js"></script>
+</body>
+</html>

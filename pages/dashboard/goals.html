@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fit Unity - Set Your Goals</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="../../assets/styles/dashboard/goals.css">
+</head>
+<body>
+
+  <div class="goals-modal">
+    
+    <header class="modal-header">
+      <button class="btn-close" id="closeBtn" title="Close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      
+      <svg class="header-wave" viewBox="0 0 1440 150" preserveAspectRatio="none">
+        <path fill="#ffffff" fill-opacity="1" d="M0,64L80,74.7C160,85,320,107,480,96C640,85,800,43,960,32C1120,21,1280,43,1360,53.3L1440,64L1440,150L1360,150C1280,150,1120,150,960,150C800,150,640,150,480,150C320,150,160,150,80,150L0,150Z"></path>
+      </svg>
+    </header>
+
+    <main class="modal-body">
+      <h2>Set Your Goals</h2>
+      <hr class="divider">
+
+      <form action="#" id="goalsForm">
+        
+        <div class="form-group">
+          <label for="duration">Duration</label>
+          <select id="duration" name="duration">
+            <option value="" disabled selected>Select your duration</option>
+            <option value="1_week">1 Week</option>
+            <option value="1_month">1 Month</option>
+            <option value="3_months">3 Months</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="target">Target</label>
+          <select id="target" name="target">
+            <option value="" disabled selected>Select your target</option>
+            <option value="lose_weight">Lose Weight</option>
+            <option value="build_muscle">Build Muscle</option>
+            <option value="stay_fit">Stay Fit</option>
+          </select>
+        </div>
+
+        <div class="add-more-action">
+          <button type="button" class="btn-add"><i class="fa-solid fa-plus"></i></button>
+        </div>
+
+      </form>
+    </main>
+
+    <div class="modal-footer"></div>
+
+  </div>
+
+  <script src="../../components/dashboard/goals.js"></script>
+</body>
+</html>

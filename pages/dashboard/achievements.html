@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fit Unity - Achievements</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../../assets/styles/dashboard/achievements.css">
+</head>
+<body>
+
+  <div class="achievements-wrapper">
+    <header class="modal-header">
+      <button class="btn-close" id="closeBtn"><i class="fa-solid fa-xmark"></i></button>
+      <svg class="header-wave" viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path fill="#ffffff" fill-opacity="1" d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z"></path>
+      </svg>
+    </header>
+
+    <main class="modal-body">
+      <h2 class="page-title">Achievements</h2>
+      <hr class="divider">
+
+      <section class="ach-section">
+        <div class="section-header">
+          <h3>Owned</h3>
+          <button class="btn-edit"><i class="fa-solid fa-pen"></i> Edit</button>
+        </div>
+        
+        <div class="owned-container">
+          <div class="owned-grid">
+            
+            <div class="ach-item">
+              <div class="hex-badge bg-blue"><i class="fa-solid fa-hand-fist"></i></div>
+              <span>First Workout</span>
+            </div>
+            
+            <div class="ach-item">
+              <div class="hex-badge bg-purple"><i class="fa-solid fa-star"></i></div>
+              <span>Challenge Completer</span>
+            </div>
+            
+            <div class="ach-item">
+              <div class="hex-badge bg-red"><i class="fa-solid fa-fire"></i></div>
+              <span>Consistency Starter</span>
+            </div>
+            
+            <div class="ach-item">
+              <div class="hex-badge bg-teal"><i class="fa-regular fa-calendar-check"></i></div>
+              <span>7 Day Streak</span>
+            </div>
+            
+            <div class="ach-item">
+              <div class="hex-badge bg-olive"><i class="fa-solid fa-hammer"></i></div>
+              <span>The Grinder</span>
+            </div>
+            
+            <div class="ach-item">
+              <div class="hex-badge bg-green"><i class="fa-solid fa-award"></i></div>
+              <span>Newbie Starter</span>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <section class="ach-section">
+        <h3>Not Owned</h3>
+        <div class="not-owned-list">
+          
+          <div class="ach-card">
+            <div class="hex-badge bg-light-blue"><span class="badge-text">20</span></div>
+            <div class="ach-info">
+              <h4>Rising Challenger</h4>
+              <p>Reached level 20</p>
+            </div>
+            <button class="btn-claim" disabled>Claim</button>
+          </div>
+
+          <div class="ach-card">
+            <div class="hex-badge bg-yellow"><span class="badge-text">50</span></div>
+            <div class="ach-info">
+              <h4>Elite Champion</h4>
+              <p>Reached level 50</p>
+            </div>
+            <button class="btn-claim" disabled>Claim</button>
+          </div>
+
+          <div class="ach-card">
+            <div class="hex-badge bg-green-alt"><i class="fa-solid fa-head-side-virus"></i></div>
+            <div class="ach-info">
+              <h4>Quick Learner</h4>
+              <p>Watch workout tutorial</p>
+            </div>
+            <button class="btn-claim" disabled>Claim</button>
+          </div>
+
+          <div class="ach-card">
+            <div class="hex-badge bg-pink"><i class="fa-solid fa-coins"></i></div>
+            <div class="ach-info">
+              <h4>Rich Spender</h4>
+              <p>Spend fit token</p>
+            </div>
+            <button class="btn-claim" disabled>Claim</button>
+          </div>
+
+          <div class="ach-card">
+            <div class="hex-badge bg-red-special"><i class="fa-solid fa-certificate"></i></div>
+            <div class="ach-info">
+              <h4>Special User</h4>
+              <p>Buy the basic plan</p>
+            </div>
+            <button class="btn-claim claim-plan" data-plan-req="basic" disabled>Claim</button>
+          </div>
+
+          <div class="ach-card">
+            <div class="hex-badge bg-purple-premium"><i class="fa-solid fa-crown"></i></div>
+            <div class="ach-info">
+              <h4>Premium User</h4>
+              <p>Buy the premium plan</p>
+            </div>
+            <button class="btn-claim claim-plan" data-plan-req="premium" disabled>Claim</button>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <div class="modal-footer"></div>
+  </div>
+  <fu-modal id="customModal"></fu-modal>
+  <fu-alert id="customAlert"></fu-alert>
+
+  <script src="../../components/dashboard/achievements.js"></script>
+  <script src="../../components/Alert.js"></script>
+  <script src="../../components/Modal.js"></script>
+</body>
+</html>

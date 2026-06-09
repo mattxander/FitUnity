@@ -1,0 +1,247 @@
+/* --- Global Initializations --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+.forgot-container {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  position: relative;
+}
+
+/* --- Left Accent Split Pane --- */
+.branding-side {
+  flex: 1.1;
+  background-color: #009bb4; 
+  position: relative;
+  display: flex;
+  align-items: flex-start; 
+  justify-content: flex-start;
+  padding-left: 10%;
+  padding-top: 130px;
+  z-index: 1;
+}
+
+.title-wrapper h1 {
+  font-size: 4.2rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.2;
+  position: relative;
+  z-index: 5;
+  letter-spacing: -1px;
+}
+
+.left-wave-divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: -150px;
+  width: 300px;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.left-wave-divider svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* --- Right Side Pane (Form) --- */
+.form-side {
+  flex: 0.9;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  padding: 40px;
+  position: relative;
+  z-index: 3;
+}
+
+.form-wrapper {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+}
+
+.height-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.height-heading {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* --- Vertical Ruler Component Styles --- */
+.vertical-ruler-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  height: 280px; /* Tinggi penggaris yang terlihat */
+  width: 250px;
+  margin-bottom: 10px;
+}
+
+/* Panah Penunjuk Kiri & Kanan */
+.ruler-pointer {
+  width: 0;
+  height: 0;
+  border-top: 16px solid transparent;
+  border-bottom: 16px solid transparent;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 5;
+}
+
+.pointer-left {
+  border-left: 22px solid #0c3643;
+  left: 20px;
+}
+
+.pointer-right {
+  border-right: 22px solid #0c3643;
+  right: 20px;
+}
+
+/* Jendela Scroll */
+.ruler-window {
+  height: 100%;
+  width: 140px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  position: relative;
+  scrollbar-width: none; 
+  -ms-overflow-style: none;
+  cursor: grab;
+}
+
+.ruler-window:active {
+  cursor: grabbing;
+}
+
+.ruler-window::-webkit-scrollbar {
+  display: none;
+}
+
+.ruler-track {
+  display: flex;
+  flex-direction: column; /* Baris menurun */
+  align-items: flex-start;
+  width: 100%;
+  /* Padding agar angka pertama & terakhir bisa di tengah */
+  padding: 140px 0; 
+}
+
+/* Tick marks (Garis) */
+.tick-wrapper {
+  position: relative;
+  width: 100%;
+  height: 12px; /* Jarak vertikal antar garis */
+  display: flex;
+  align-items: center;
+}
+
+.tick {
+  height: 4px;
+  background-color: #009bb4;
+  border-radius: 2px;
+}
+
+.tick.major {
+  width: 45px;
+  background-color: #0c3643;
+  margin-left: 15px; /* Jarak dari kiri */
+}
+
+.tick.minor {
+  width: 28px;
+  margin-left: 23px;
+  opacity: 0.7;
+}
+
+/* Angka disamping garis major */
+.tick-value {
+  position: absolute;
+  left: 75px; /* Jarak teks ke garis */
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #0c3643;
+}
+
+/* Fade overlay atas bawah */
+.fade-overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 80px;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.fade-top {
+  top: 0;
+  background: linear-gradient(to bottom, #ffffff 15%, rgba(255,255,255,0));
+}
+
+.fade-bottom {
+  bottom: 0;
+  background: linear-gradient(to top, #ffffff 15%, rgba(255,255,255,0));
+}
+
+/* --- Action Button --- */
+.action-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.btn-submit {
+  width: 180px;
+  padding: 12px 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(to right, #00b4cc, #004d61);
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-submit:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 77, 97, 0.25);
+}
+
+/* --- Responsive Setting --- */
+@media (max-width: 960px) {
+  .forgot-container { flex-direction: column; }
+  .branding-side { flex: 0.3; padding: 40px 20px; justify-content: center; }
+  .title-wrapper h1 { font-size: 2.5rem; text-align: center; }
+  .left-wave-divider { display: none; }
+  .form-side { flex: 1; padding: 40px 20px; }
+}

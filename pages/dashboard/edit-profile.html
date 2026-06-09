@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fit Unity - Edit Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="../../assets/styles/dashboard/edit-profile.css">
+</head>
+<body>
+
+  <div class="edit-profile-wrapper">
+    
+    <header class="modal-header">
+      <button class="btn-close" id="closeBtn" title="Close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      
+      <svg class="header-wave" viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path fill="#ffffff" fill-opacity="1" d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z"></path>
+      </svg>
+    </header>
+
+    <main class="modal-body">
+      
+      <h2 class="page-title">Edit Profile</h2>
+
+      <div class="avatar-section">
+        <div class="avatar-container">
+          <i class="fa-regular fa-circle-user avatar-icon"></i>
+          <button class="btn-edit-avatar">
+            <i class="fa-solid fa-pen"></i>
+          </button>
+        </div>
+      </div>
+      <hr class="divider">
+
+      <form action="#" id="editProfileForm" class="edit-form">
+        
+        <div class="form-group">
+          <label for="username">Username</label>
+          <div class="input-wrapper">
+            <input type="text" id="username" placeholder="Unemployed">
+            <i class="fa-solid fa-pen input-icon"></i>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="fullName">Full name</label>
+          <div class="input-wrapper">
+            <input type="text" id="fullName" placeholder="New User">
+            <i class="fa-solid fa-pen input-icon"></i>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <div class="input-wrapper">
+            <input type="email" id="email" placeholder="Hello123@gmail.com" readonly>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="dob">Date of Birth</label>
+          <div class="input-wrapper">
+            <input type="text" id="dob" placeholder="12-12-2007" readonly>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="gender">Gender</label>
+          <div class="input-wrapper">
+            <input type="text" id="gender" placeholder="Male" readonly>
+            </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group half">
+            <label for="height">Height</label>
+            <div class="input-wrapper">
+              <input type="text" id="height" placeholder="180 cm">
+              <i class="fa-solid fa-pen input-icon"></i>
+            </div>
+          </div>
+          <div class="form-group half">
+            <label for="weight">Weight</label>
+            <div class="input-wrapper">
+              <input type="text" id="weight" placeholder="70 Kg">
+              <i class="fa-solid fa-pen input-icon"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="bio">Bio</label>
+          <div class="input-wrapper">
+            <textarea id="bio" rows="4" placeholder="Hello i'm new user........."></textarea>
+            <i class="fa-solid fa-pen textarea-icon"></i>
+          </div>
+        </div>
+
+        <div class="action-buttons">
+          <button type="button" class="btn-action change-acc">Change Profile</button>
+          <button type="button" class="btn-action delete-acc">Delete Account</button>
+        </div>
+
+      </form>
+    </main>
+
+    <div class="modal-footer"></div>
+
+  </div>
+
+  <script src="../../components/dashboard/edit-profile.js"></script>
+</body>
+</html>

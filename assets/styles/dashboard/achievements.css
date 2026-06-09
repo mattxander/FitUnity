@@ -1,0 +1,313 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #ffffff;
+  min-height: 100vh;
+}
+
+.achievements-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  position: relative;
+}
+
+.modal-header {
+  background: linear-gradient(135deg, #034b5c, #009bb4);
+  height: 120px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.btn-close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 2rem;
+  cursor: pointer;
+  z-index: 100;
+  transition: transform 0.2s;
+}
+
+.btn-close:hover {
+  transform: scale(1.1);
+}
+
+.header-wave {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  z-index: 1;
+}
+
+.modal-body {
+  flex: 1;
+  max-width: 650px;
+  width: 90%;
+  margin: 0 auto;
+  padding-top: 20px;
+  padding-bottom: 50px;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #000;
+  position: relative;
+  z-index: 1;
+}
+
+.divider {
+  border: none;
+  border-bottom: 2px solid #ccc;
+  margin-bottom: 30px;
+}
+
+.ach-section {
+  margin-bottom: 40px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.ach-section h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #000;
+}
+
+.btn-edit {
+  background: none;
+  border: none;
+  color: #014d5c;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+}
+
+.btn-edit i {
+  margin-right: 5px;
+}
+
+.owned-container {
+  border: 1px solid #aaa;
+  border-radius: 8px;
+  padding: 20px;
+  background-color: #fff;
+}
+
+.owned-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  text-align: center;
+}
+
+.ach-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ach-item span {
+  font-size: 0.75rem;
+  font-weight: 500;
+  margin-top: 10px;
+  max-width: 80px;
+  line-height: 1.2;
+}
+
+.not-owned-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.ach-card {
+  display: flex;
+  align-items: center;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+  padding: 15px 20px;
+  background-color: #fff;
+}
+
+.ach-info {
+  flex: 1;
+  margin-left: 15px;
+}
+
+.ach-info h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 3px;
+}
+
+.ach-info p {
+  font-size: 0.8rem;
+  color: #333;
+}
+
+.btn-claim {
+  background-color: #d1d1d1;
+  color: #666;
+  border: none;
+  padding: 8px 25px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: not-allowed;
+  font-family: 'Poppins', sans-serif;
+}
+
+.btn-claim.active {
+  background-color: #009bb4;
+  color: #fff;
+  cursor: pointer;
+}
+
+.btn-claim.claimed {
+  background-color: rgb(0, 75, 75);
+  color: #fff;
+  cursor: not-allowed;
+}
+
+.hex-badge {
+  width: 60px;
+  height: 65px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 1.8rem;
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+}
+
+.badge-text {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.bg-blue {
+  background-color: #1a73e8;
+}
+
+.bg-purple {
+  background-color: #9c27b0;
+}
+
+.bg-red {
+  background-color: #e53935;
+}
+
+.bg-teal {
+  background-color: #009bb4;
+}
+
+.bg-olive {
+  background-color: #7cb342;
+}
+
+.bg-green {
+  background-color: #4caf50;
+}
+
+.bg-light-blue {
+  background-color: #29b6f6;
+}
+
+.bg-yellow {
+  background-color: #ffca28;
+}
+
+.bg-green-alt {
+  background-color: #00e676;
+}
+
+.bg-pink {
+  background-color: #f50057;
+}
+
+.bg-red-special {
+  background-color: #ff1744;
+}
+
+.bg-purple-premium {
+  background-color: #d500f9;
+}
+
+.modal-footer {
+  height: 60px;
+  background: linear-gradient(to bottom, #024e61, #01181f);
+  width: 100%;
+  margin-top: auto;
+}
+
+.owned-grid.edit-mode .ach-item {
+  cursor: grab;
+  position: relative;
+  animation: wiggle 0.3s infinite alternate ease-in-out;
+}
+
+.owned-grid.edit-mode .ach-item:active {
+  cursor: grabbing;
+}
+
+.ach-item.dragging {
+  opacity: 0.5;
+  transform: scale(1.1);
+  animation: none;
+  z-index: 10;
+}
+
+.ach-item.drag-over {
+  border: 2px dashed #009bb4;
+  border-radius: 12px;
+  transform: scale(1.05);
+  background-color: rgba(0, 155, 180, 0.05);
+}
+
+@keyframes wiggle {
+  0% {
+    transform: rotate(-2deg);
+  }
+
+  100% {
+    transform: rotate(2deg);
+  }
+}
+
+@media (max-width: 500px) {
+  .owned-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ach-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .ach-info {
+    margin-left: 0;
+  }
+}

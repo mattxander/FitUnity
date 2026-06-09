@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fit Unity - Challenges</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../../assets/styles/dashboard/challenges.css">
+</head>
+<body>
+
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <nav class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <button class="menu-toggle close-btn" id="closeBtn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+          <path d="M0 0h24v24H0z" fill="none" />
+          <path fill="currentColor" d="m12 13.4l-4.9 4.9q-.275.275-.7.275t-.7-.275t-.275-.7t.275-.7l4.9-4.9l-4.9-4.9q-.275-.275-.275-.7t.275-.7t.7-.275t.7.275l4.9 4.9l4.9-4.9q.275-.275.7-.275t.7.275t.275.7t-.275.7L13.4 12l4.9 4.9q.275.275.275.7t-.275.7t-.7.275t-.7-.275z" />
+        </svg>
+      </button>
+    </div>
+    <ul class="nav-links">
+      <li><a href="home.html"><i class="fa-solid fa-house"></i> Home</a></li>
+      <li class="active"><a href="challenges.html"><i class="fa-solid fa-bullseye"></i> Challenge</a></li>
+      <li><a href="workout.html"><i class="fa-solid fa-dumbbell"></i> Workout</a></li>
+      <li><a href="shop.html"><i class="fa-solid fa-bag-shopping"></i> Shop</a></li>
+      <li><a href="profile.html"><i class="fa-solid fa-user"></i> Profile</a></li>
+    </ul>
+  </nav>
+
+  <main class="main-content">
+    
+    <div class="top-header">
+      <button class="menu-toggle open-btn" id="openBtn"><i class="fa-solid fa-bars"></i></button>
+      <svg class="header-wave" viewBox="0 0 1440 320" preserveAspectRatio="none">
+        <path fill="#ffffff" fill-opacity="1" d="M0,224L80,213.3C160,203,320,181,480,181.3C640,181,800,203,960,197.3C1120,192,1280,160,1360,144L1440,128L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,800,320L0,320Z"></path>
+      </svg>
+    </div>
+
+    <div class="content-container">
+      <h1 class="page-title">Challenges</h1>
+      <hr class="title-divider">
+
+      <div class="stats-row">
+        <div class="level-card">
+          <div class="level-info">
+            <strong id="chalLevelText">Level --</strong> <span id="chalRankText">Healthy Starter</span>
+          </div>
+          <div class="progress-bar-container">
+            <div class="progress-bar" id="chalXpBar" style="width: 0%;"></div>
+          </div>
+          <div class="xp-text" id="chalXpText">--/-- XP</div>
+        </div>
+        
+        <div class="streak-card">
+          <div class="streak-info">
+            <strong id="chalStreakText">- Days</strong>
+            <span>Streak</span>
+          </div>
+          <div class="fire-icon">🔥</div>
+        </div>
+      </div>
+
+      <div class="tab-toggle">
+        <button class="tab-btn active" id="btnDaily">Daily</button>
+        <button class="tab-btn" id="btnWeekly">Weekly</button>
+      </div>
+
+      <div id="dailyContent">
+        <div class="challenges-list">
+          <div class="challenge-card daily">
+            <div class="card-header">
+              <h3>Daily Challenge</h3><span class="time-left">20h 10m</span>
+            </div>
+            <div class="card-body">
+              <div class="card-icon"><i class="fa-solid fa-dumbbell"></i></div>
+              <div class="card-details">
+                <h4>Complete 10 Squats</h4><p>Do 10 squats to earn your reward!</p>
+                <div class="challenge-progress">
+                  <span>0/10</span><div class="mini-progress"><div class="fill" style="width: 0%;"></div></div>
+                  <span class="xp-reward"><i class="fa-solid fa-bolt"></i> +30 XP</span>
+                </div>
+              </div>
+              <button class="btn-start exercise-btn" data-type="daily" data-id="squats" data-max="10" data-duration="30" data-xp="30" data-state="start">Start</button>
+            </div>
+          </div>
+
+          <div class="challenge-card daily">
+            <div class="card-header">
+              <h3>Daily Challenge</h3><span class="time-left">20h 10m</span>
+            </div>
+            <div class="card-body">
+              <div class="card-icon"><i class="fa-solid fa-person-walking"></i></div>
+              <div class="card-details">
+                <h4>Walk for 30 minutes</h4><p>Walk for 30 minutes to earn your reward!</p>
+                <div class="challenge-progress">
+                  <span>0/30</span><div class="mini-progress"><div class="fill" style="width: 0%;"></div></div>
+                  <span class="xp-reward"><i class="fa-solid fa-bolt"></i> +30 XP</span>
+                </div>
+              </div>
+              <button class="btn-start exercise-btn" data-type="daily" data-id="walk" data-max="30" data-duration="1800" data-xp="30" data-state="start">Start</button>
+            </div>
+          </div>
+
+          <div class="challenge-card daily">
+            <div class="card-header">
+              <h3>Daily Challenge</h3><span class="time-left">20h 10m</span>
+            </div>
+            <div class="card-body">
+              <div class="card-icon"><i class="fa-solid fa-person-praying"></i></div>
+              <div class="card-details">
+                <h4>Meditate for 15 minutes</h4><p>Meditate for 15 minutes to earn your reward!</p>
+                <div class="challenge-progress">
+                  <span>0/15</span><div class="mini-progress"><div class="fill" style="width: 0%;"></div></div>
+                  <span class="xp-reward"><i class="fa-solid fa-bolt"></i> +30 XP</span>
+                </div>
+              </div>
+              <button class="btn-start exercise-btn" data-type="daily" data-id="meditate" data-max="15" data-duration="900" data-xp="30" data-state="start">Start</button>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="section-title">Today's Progress</h3>
+        <div class="progress-summary-card">
+          <div class="progress-ring" id="todayProgressRing">
+            <div class="progress-ring-inner" id="todayPercentText">0%</div>
+          </div>
+          <div class="progress-stats">
+            <div class="stat-item">
+              <strong>Challenge completed</strong>
+              <div class="stat-bar-row">
+                <span id="todayChalText">0/3</span>
+                <div class="summary-bar-bg"><div class="progress-bar" id="todayChalBar" style="width: 0%; background-color:#009bb4;"></div></div>
+              </div>
+            </div>
+            <div class="stat-item">
+              <strong>XP earned</strong>
+              <div class="stat-bar-row">
+                <span id="todayXpText">0/90</span>
+                <div class="summary-bar-bg"><div class="progress-bar" id="todayXpBar" style="width: 0%; background-color:#009bb4;"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="leaderboard-card">
+          <div class="leaderboard-header"><h3><i class="fa-solid fa-ranking-star"></i> Leaderboard</h3></div>
+          <div class="leaderboard-list">
+            <div class="lb-item"><div class="lb-rank"><i class="fa-solid fa-medal" style="color: #FFD700;"></i></div><div class="lb-name">Richard</div></div>
+            <div class="lb-item"><div class="lb-rank"><i class="fa-solid fa-medal" style="color: #C0C0C0;"></i></div><div class="lb-name">Ryan</div></div>
+            <div class="lb-item"><div class="lb-rank"><i class="fa-solid fa-medal" style="color: #CD7F32;"></i></div><div class="lb-name">Matthew</div></div>
+            <div class="lb-item"><div class="lb-rank num">4</div><div class="lb-name">Filbert</div></div>
+            <div class="lb-item"><div class="lb-rank num">5</div><div class="lb-name">Raynard</div></div>
+          </div>
+        </div>
+        <a href="leaderboard.html" class="see-more">See more</a>
+      </div> 
+
+      <div id="weeklyContent" class="hidden">
+        <div class="challenges-list">
+          <div class="challenge-card weekly">
+            <div class="card-header">
+              <h3>Weekly Challenge</h3><span class="time-left">6d 20 h 10 m</span>
+            </div>
+            <div class="card-body">
+              <div class="card-icon"><i class="fa-solid fa-clipboard-list"></i></div>
+              <div class="card-details">
+                <h4>Finish 10 Daily Challenges!</h4><p>Do 10 daily challenges this week!</p>
+                <div class="challenge-progress">
+                  <span>0/10</span><div class="mini-progress"><div class="fill" style="width: 0%;"></div></div>
+                  <span class="xp-reward"><i class="fa-solid fa-bolt"></i> +100 XP</span>
+                </div>
+              </div>
+              <button class="btn-start exercise-btn" data-type="weekly" data-id="week1" data-max="10" data-duration="10" data-xp="100" data-state="start">Start</button>
+            </div>
+          </div>
+
+          <div class="challenge-card weekly">
+            <div class="card-header">
+              <h3>Weekly Challenge</h3><span class="time-left">6d 20 h 10 m</span>
+            </div>
+            <div class="card-body">
+              <div class="card-icon"><i class="fa-solid fa-person-walking"></i></div>
+              <div class="card-details">
+                <h4>Walk 20.000 Steps!</h4><p>Walk 20.000 steps to earn your reward!</p>
+                <div class="challenge-progress">
+                  <span>0/20</span><div class="mini-progress"><div class="fill" style="width: 0%;"></div></div>
+                  <span class="xp-reward"><i class="fa-solid fa-bolt"></i> +150 XP</span>
+                </div>
+              </div>
+              <button class="btn-start exercise-btn" data-type="weekly" data-id="week2" data-max="20" data-duration="10" data-xp="150" data-state="start">Start</button>
+            </div>
+          </div>
+
+          <div class="challenge-card weekly">
+            <div class="card-header">
+              <h3>Weekly Challenge</h3><span class="time-left">6d 20 h 10 m</span>
+            </div>
+            <div class="card-body">
+              <div class="card-icon"><i class="fa-solid fa-dumbbell"></i></div>
+              <div class="card-details">
+                <h4>Complete 150 Total Reps!</h4><p>Complete a total of 150 reps of any exercise!</p>
+                <div class="challenge-progress">
+                  <span>0/150</span><div class="mini-progress"><div class="fill" style="width: 0%;"></div></div>
+                  <span class="xp-reward"><i class="fa-solid fa-bolt"></i> +150 XP</span>
+                </div>
+              </div>
+              <button class="btn-start exercise-btn" data-type="weekly" data-id="week3" data-max="150" data-duration="10" data-xp="150" data-state="start">Start</button>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="section-title">Weekly Progress</h3>
+        <div class="progress-summary-card">
+          <div class="progress-ring-container">
+            <div class="progress-ring" id="weeklyProgressRing">
+              <div class="progress-ring-inner" id="weeklyPercentText">0%</div>
+            </div>
+          </div>
+          <div class="progress-stats">
+            <div class="stat-item">
+              <div class="stat-labels"><strong>Challenge completed</strong></div>
+              <div class="stat-bar-row">
+                <span id="weeklyChalText">0/3</span>
+                <div class="summary-bar-bg"><div class="progress-bar" id="weeklyChalBar" style="width: 0%; background-color:#009bb4;"></div></div>
+              </div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-labels"><strong>XP earned</strong></div>
+              <div class="stat-bar-row">
+                <span id="weeklyXpText">0/400</span>
+                <div class="summary-bar-bg"><div class="progress-bar" id="weeklyXpBar" style="width: 0%; background-color:#009bb4;"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="leaderboard-card">
+          <div class="leaderboard-header"><h3><i class="fa-solid fa-ranking-star"></i> Leaderboard</h3></div>
+          <div class="leaderboard-list">
+            <div class="lb-item"><div class="lb-rank"><i class="fa-solid fa-medal" style="color: #FFD700;"></i></div><div class="lb-name">Darren</div></div>
+            <div class="lb-item"><div class="lb-rank"><i class="fa-solid fa-medal" style="color: #C0C0C0;"></i></div><div class="lb-name">Ryan</div></div>
+            <div class="lb-item"><div class="lb-rank"><i class="fa-solid fa-medal" style="color: #CD7F32;"></i></div><div class="lb-name">Dexter</div></div>
+            <div class="lb-item"><div class="lb-rank num">4</div><div class="lb-name">Filbert</div></div>
+            <div class="lb-item"><div class="lb-rank num">5</div><div class="lb-name">Raynard</div></div>
+          </div>
+        </div>
+        <a href="leaderboard.html" class="see-more">See more</a>
+      </div> 
+    </div>
+  </main>
+
+  <script src="../../components/dashboard/challenges.js"></script>
+</body>
+</html>

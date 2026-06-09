@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fit Unity - Workout</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../../assets/styles/dashboard/workout.css">
+</head>
+<body>
+
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <nav class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <button class="menu-toggle close-btn" id="closeBtn">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+    <ul class="nav-links">
+      <li><a href="home.html"><i class="fa-solid fa-house"></i> Home</a></li>
+      <li><a href="challenges.html"><i class="fa-solid fa-bullseye"></i> Challenge</a></li>
+      <li class="active"><a href="workout.html"><i class="fa-solid fa-dumbbell"></i> Workout</a></li>
+      <li><a href="shop.html"><i class="fa-solid fa-bag-shopping"></i> Shop</a></li>
+      <li><a href="profile.html"><i class="fa-solid fa-user"></i> Profile</a></li>
+    </ul>
+  </nav>
+
+  <main class="main-content">
+    
+    <div class="top-header">
+      <button class="menu-toggle open-btn" id="openBtn">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <svg class="header-wave" viewBox="0 0 1440 320" preserveAspectRatio="none">
+        <path fill="#ffffff" fill-opacity="1" d="M0,224L80,213.3C160,203,320,181,480,181.3C640,181,800,203,960,197.3C1120,192,1280,160,1360,144L1440,128L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,800,320L0,320Z"></path>
+      </svg>
+    </div>
+
+    <div class="content-container">
+      
+      <div class="page-header-row">
+        <div class="page-title-text">
+          <h1 class="page-title">Workout</h1>
+          <p class="page-subtitle">Train your body. Level up your life.</p>
+        </div>
+        <div class="crown-icon">
+          <a href="subscription.html" class="crown-icon">
+            <i class="fa-solid fa-crown"></i>
+          </a>
+        </div>
+      </div>
+      <hr class="title-divider">
+
+      <div class="todays-plan-card">
+        <div class="plan-header">
+          <div class="plan-title">
+            <i class="fa-regular fa-calendar-check"></i>
+            <h2>Today's Plan</h2>
+          </div>
+          <span class="plan-subtitle">3 Workouts (~15-30 mins)</span>
+        </div>
+
+        <div class="plan-list">
+          
+          <div class="plan-item">
+            <div class="item-img-placeholder">
+              <i class="fa-solid fa-person-arrow-down-to-line"></i> </div>
+            <div class="item-details">
+              <h4>Push Up</h4>
+              <p class="item-category">Upper Body, Beginner</p>
+              <div class="item-meta">
+                <span><i class="fa-regular fa-clock"></i> 5-10 mins</span>
+                <span class="xp-text"><i class="fa-solid fa-bolt"></i> +30 XP</span>
+              </div>
+            </div>
+            <button class="btn-start-workout"><i class="fa-solid fa-play"></i> Start</button>
+          </div>
+
+          <div class="plan-item">
+            <div class="item-img-placeholder">
+              <i class="fa-solid fa-child-reaching"></i>
+            </div>
+            <div class="item-details">
+              <h4>Sit Up</h4>
+              <p class="item-category">Core, Beginner</p>
+              <div class="item-meta">
+                <span><i class="fa-regular fa-clock"></i> 5-10 mins</span>
+                <span class="xp-text"><i class="fa-solid fa-bolt"></i> +30 XP</span>
+              </div>
+            </div>
+            <button class="btn-start-workout"><i class="fa-solid fa-play"></i> Start</button>
+          </div>
+
+          <div class="plan-item">
+            <div class="item-img-placeholder">
+              <i class="fa-solid fa-person-walking"></i>
+            </div>
+            <div class="item-details">
+              <h4>Squat</h4>
+              <p class="item-category">Lower Body, Beginner</p>
+              <div class="item-meta">
+                <span><i class="fa-regular fa-clock"></i> 5-10 mins</span>
+                <span class="xp-text"><i class="fa-solid fa-bolt"></i> +30 XP</span>
+              </div>
+            </div>
+            <button class="btn-start-workout"><i class="fa-solid fa-play"></i> Start</button>
+          </div>
+
+        </div>
+        
+        <div class="plan-footer">
+          <span class="fire-icon">🔥</span> Complete all workouts to get <span class="bonus-text">+50 bonus XP!</span>
+        </div>
+      </div>
+
+      <div class="category-list">
+        
+        <div class="category-card beginner">
+          <div class="cat-icon-container">
+            <i class="fa-solid fa-award"></i>
+          </div>
+          <div class="cat-details">
+            <h3>Beginner Workouts</h3>
+            <p>Start your fitness journey!</p>
+            <span class="workout-count-pill">5 Workouts</span>
+          </div>
+          <button class="btn-explore green">Explore <i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+
+        <div class="category-card intermediate">
+          <div class="cat-icon-container">
+            <i class="fa-solid fa-award"></i>
+          </div>
+          <div class="cat-details">
+            <h3>Intermediate Workouts</h3>
+            <p>Build muscle and endurance!</p>
+            <span class="workout-count-pill">3 Workouts</span>
+          </div>
+          <button class="btn-explore blue">Explore <i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+
+        <div class="category-card advanced">
+          <div class="cat-icon-container">
+            <i class="fa-solid fa-award"></i>
+          </div>
+          <div class="cat-details">
+            <h3>Advanced Workouts</h3>
+            <p>Challenge your limits!</p>
+            <span class="workout-count-pill">3 Workouts</span>
+          </div>
+          <button class="btn-explore purple">Explore <i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <script src="../../components/dashboard/workout.js"></script>
+</body>
+</html>

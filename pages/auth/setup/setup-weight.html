@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitUnity - Set Up Weight</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../assets/styles/auth/setup/setup-weight.css">
+</head>
+<body>
+
+  <main class="forgot-container">
+    
+    <section class="branding-side">
+      <div class="title-wrapper">
+        <h1>Set Up<br>Your Profile</h1>
+      </div>
+      
+      <div class="left-wave-divider">
+        <svg viewBox="0 0 200 1000" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M200,0 C90,150 240,350 90,600 C25,730 160,900 50,1000 L0,1000 L0,0 Z" fill="#0c3643" opacity="0.9"></path>
+          <path d="M165,0 C65,150 205,350 65,600 C5,720 130,900 25,1000 L0,1000 L0,0 Z" fill="#009bb4"></path>
+        </svg>
+      </div>
+    </section>
+
+    <section class="form-side">
+      <div class="form-wrapper">
+        
+        <form action="#" method="POST" class="weight-form" id="weightForm">
+          
+          <h2 class="weight-heading">What's Your Weight?</h2>
+
+          <div class="ruler-container">
+            <div class="ruler-pointer pointer-down"></div>
+            
+            <div class="ruler-window" id="rulerWindow">
+              <div class="ruler-track" id="rulerTrack">
+                </div>
+              <div class="fade-overlay fade-left"></div>
+              <div class="fade-overlay fade-right"></div>
+            </div>
+
+            <div class="ruler-pointer pointer-up"></div>
+            
+            <input type="hidden" id="selectedWeight" name="weight" value="67">
+          </div>
+
+          <div class="action-container">
+            <button type="submit" class="btn-submit">Confirm</button>
+          </div>
+
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script src="../../../components/auth/setup/setup-weight.js" defer></script>
+</body>
+</html>

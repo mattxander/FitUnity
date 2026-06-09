@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fit Unity - Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../../assets/styles/dashboard/profile.css">
+
+  <link rel="stylesheet" href="../../assets/styles/globals.css" >
+  <script> 
+    if (localStorage.getItem("fitunity_theme") === "dark") {
+      document.documentElement.classList.add("dark-theme");
+    } 
+  </script>
+</head>
+<body>
+
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <nav class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <button class="menu-toggle close-btn" id="closeBtn">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+    <ul class="nav-links">
+      <li><a href="home.html"><i class="fa-solid fa-house"></i> Home</a></li>
+      <li><a href="challenges.html"><i class="fa-solid fa-bullseye"></i> Challenge</a></li>
+      <li><a href="workout.html"><i class="fa-solid fa-dumbbell"></i> Workout</a></li>
+      <li><a href="shop.html"><i class="fa-solid fa-bag-shopping"></i> Shop</a></li>
+      <li class="active"><a href="profile.html"><i class="fa-solid fa-user"></i> Profile</a></li>
+    </ul>
+  </nav>
+
+  <main class="main-content">
+    
+    <div class="top-header">
+      <button class="menu-toggle open-btn" id="openBtn">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <svg class="header-wave" viewBox="0 0 1440 320" preserveAspectRatio="none">
+        <path fill="#ffffff" fill-opacity="1" d="M0,224L80,213.3C160,203,320,181,480,181.3C640,181,800,203,960,197.3C1120,192,1280,160,1360,144L1440,128L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,800,320L0,320Z"></path>
+      </svg>
+    </div>
+
+    <div class="content-container">
+      
+      <div class="profile-card">
+        <div class="profile-avatar">
+          <i class="fa-solid fa-circle-user"></i>
+        </div>
+        <div class="profile-details">
+          <div class="profile-header-top">
+            <div class="profile-texts">
+              <h2 id = "userGreeting">Hi, User!</h2>
+              <p>Healthy Starter</p>
+              <span class="level-badge" id="profLevelBadge">Level 5</span>
+            </div>
+            <div class="crown-icon">
+              <a href="subscription.html" class="crown-icon">
+                <i class="fa-solid fa-crown"></i>
+              </a>
+            </div>
+          </div>
+          <div class="progress-container">
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill" id="profXpBar" style="width: 50%;"></div>
+            </div>
+            <div class="xp-text" id="profXpText">50/100 XP</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="profile-stats-grid">
+        <div class="p-stat-item">
+          <div class="icon-circle bg-blue-light"><i class="fa-solid fa-hand-fist icon-blue"></i></div>
+          <strong id="profWorkouts">24</strong>
+          <span>Workouts Completed</span>
+        </div>
+        <div class="p-stat-item">
+          <div class="icon-circle bg-yellow-light"><i class="fa-solid fa-star icon-yellow"></i></div>
+          <strong id="profTotalXp">450</strong>
+          <span>Total XP Earned</span>
+        </div>
+        <div class="p-stat-item">
+          <div class="icon-circle bg-teal-light"><i class="fa-solid fa-file-circle-check icon-teal"></i></div>
+          <strong id="profChallenges">12</strong>
+          <span>Challenges Completed</span>
+        </div>
+        <div class="p-stat-item">
+          <div class="icon-circle bg-red-light"><i class="fa-solid fa-fire icon-red"></i></div>
+          <strong id="profStreak">7</strong>
+          <span>Longest Streak (days)</span>
+        </div>
+      </div>
+
+      <div class="profile-middle-grid">
+        
+        <div class="goals-card">
+          <h3>Set Your Fitness Goals</h3>
+          <div class="goals-content">
+            <i class="fa-solid fa-trophy goals-icon"></i>
+            <p>Create your own journey by set your goals</p>
+          </div>
+          <div class="goals-action">
+            <a href="goals.html" class="btn-outline">Start</a>
+          </div>
+        </div>
+
+        <div class="achievements-card">
+          <div class="ach-header">
+            <h3>Achievements</h3>
+            <a href="achievements.html" class="view-all">View All ></a>
+          </div>
+          <div class="ach-grid">
+            
+            <div class="ach-item">
+              <div class="hex-badge bg-blue"><i class="fa-solid fa-hand-fist"></i></div>
+              <span>First Workout</span>
+            </div>
+            <div class="ach-item">
+              <div class="hex-badge bg-purple"><i class="fa-solid fa-star"></i></div>
+              <span>Challenge Completer</span>
+            </div>
+            <div class="ach-item">
+              <div class="hex-badge bg-red"><i class="fa-solid fa-fire"></i></div>
+              <span>Consistency Starter</span>
+            </div>
+            <div class="ach-item">
+              <div class="hex-badge bg-blue-alt"><i class="fa-regular fa-calendar-check"></i></div>
+              <span>7 Day Streak</span>
+            </div>
+            <div class="ach-item">
+              <div class="hex-badge bg-green"><i class="fa-solid fa-hammer"></i></div>
+              <span>The Grinder</span>
+            </div>
+            <div class="ach-item">
+              <div class="hex-badge bg-teal"><i class="fa-solid fa-shield-heart"></i></div>
+              <span>Healthy Starter</span>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <div class="options-list">
+        <a href="edit-profile.html" class="option-item">
+          <i class="fa-regular fa-user"></i> Edit Profile
+        </a>
+        <a href="../auth/settings.html" class="option-item">
+          <i class="fa-solid fa-gear"></i> Settings
+        </a>
+        <a href="#" class="option-item">
+          <i class="fa-regular fa-circle-question"></i> Help & Support
+        </a>
+      </div>
+
+      <a href="../../index.html" class="btn-logout">
+        <i class="fa-solid fa-arrow-right-from-bracket"></i> Logout
+      </a>
+
+    </div>
+  </main>
+
+  <script src="../../components/dashboard/profile.js"></script>
+</body>
+</html>

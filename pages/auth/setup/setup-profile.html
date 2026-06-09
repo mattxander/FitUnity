@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitUnity - Set Up Your Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../assets/styles/auth/setup/setup-profile.css">
+</head>
+<body>
+
+  <main class="forgot-container">
+    
+    <section class="branding-side">
+      <div class="title-wrapper">
+        <h1>Set Up<br>Your Profile</h1>
+      </div>
+      
+      <div class="left-wave-divider">
+        <svg viewBox="0 0 200 1000" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M200,0 C90,150 240,350 90,600 C25,730 160,900 50,1000 L0,1000 L0,0 Z" fill="#0c3643" opacity="0.9"></path>
+          <path d="M165,0 C65,150 205,350 65,600 C5,720 130,900 25,1000 L0,1000 L0,0 Z" fill="#009bb4"></path>
+        </svg>
+      </div>
+    </section>
+
+    <section class="form-side">
+      <div class="form-wrapper">
+        
+        <form action="#" method="POST" class="forgot-form" id="profileForm">
+          
+          <h2 class="welcome-heading">Before we begin, let's set up your profile!</h2>
+
+          <div class="input-group">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" placeholder="Unemployed" required>
+          </div>
+
+          <div class="dob-section">
+            <label>Date of Birth</label>
+            <div class="dob-grid">
+              <div class="dob-box">
+                <span>Month</span>
+                <input type="number" id="dobMonth" name="dobMonth" placeholder="12" min="1" max="12" required>
+              </div>
+              <div class="dob-box">
+                <span>Day</span>
+                <input type="number" id="dobDay" name="dobDay" placeholder="12" min="1" max="31" required>
+              </div>
+              <div class="dob-box">
+                <span>Year</span>
+                <input type="number" id="dobYear" name="dobYear" placeholder="1945" min="1900" max="2026" required>
+              </div>
+            </div>
+          </div>
+
+          <div class="gender-section">
+            <label>Gender</label>
+            <div class="gender-options">
+              
+              <div class="gender-card" data-gender="male" id="maleCard">
+                <div class="gender-icon male">♂</div>
+                <span>Male</span>
+              </div>
+
+              <div class="gender-card" data-gender="female" id="femaleCard">
+                <div class="gender-icon female">♀</div>
+                <span>Female</span>
+              </div>
+
+            </div>
+            <input type="hidden" id="selectedGender" name="gender" required>
+          </div>
+
+          <div class="action-container">
+            <button type="submit" class="btn-submit">Confirm</button>
+          </div>
+
+        </form>
+
+      </div>
+    </section>
+    <fu-alert id="fualert"></fu-alert>
+  </main>
+
+  <script src="../../../components/auth/setup/setup-profile.js"></script>
+  <script src="../../../components/Alert.js" defer></script>
+</body>
+</html>

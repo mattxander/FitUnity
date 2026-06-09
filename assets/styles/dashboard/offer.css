@@ -1,0 +1,241 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #ffffff;
+  min-height: 100vh;
+}
+
+.offers-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  position: relative;
+}
+
+.modal-header {
+  background: linear-gradient(135deg, #034b5c, #009bb4);
+  height: 120px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.btn-close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 2rem;
+  cursor: pointer;
+  z-index: 100;
+  transition: transform 0.2s;
+}
+
+.btn-close:hover {
+  transform: scale(1.1);
+}
+
+.header-wave {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  z-index: 1;
+}
+
+.modal-body {
+  flex: 1;
+  max-width: 800px;
+  width: 90%;
+  margin: 0 auto;
+  padding-top: 20px;
+  padding-bottom: 50px;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #000;
+  position: relative;
+  z-index: 1;
+}
+
+.offer-section {
+  margin-bottom: 30px;
+}
+
+.section-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 10px;
+}
+
+.card {
+  border: 1.5px solid #014d5c;
+  border-radius: 8px;
+  background-color: #fff;
+  padding: 15px;
+  cursor: pointer;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.card:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.card-recommended {
+  background-color: #a9d6db;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.card-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.item-text {
+  font-weight: 800;
+  font-size: 1.2rem;
+  color: #000;
+}
+
+.plus-sign {
+  font-weight: 800;
+  font-size: 1.4rem;
+  color: #000;
+}
+
+.price {
+  font-weight: 800;
+  font-size: 1.6rem;
+  color: #000;
+}
+
+.currency {
+  font-size: 0.8rem;
+  font-weight: 800;
+  margin-left: 3px;
+}
+
+.bundle-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.card-bundle {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.bundle-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.card-divider {
+  border: none;
+  border-top: 2px solid #ccc;
+  margin-bottom: 10px;
+}
+
+.bundle-bottom {
+  text-align: right;
+}
+
+.offers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.card-small {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 12px;
+}
+
+.small-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.small-bottom {
+  text-align: right;
+}
+
+.card-small .price {
+  font-size: 1.2rem;
+}
+
+.icon-coin {
+  width: 32px;
+  height: 32px;
+  background-color: #ffaa00;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ffed4a;
+  font-size: 0.9rem;
+  box-shadow: inset -2px -2px 0 rgba(0, 0, 0, 0.1);
+}
+
+.icon-bolt-blue {
+  color: #009bb4;
+  font-size: 1.8rem;
+  transform: rotate(15deg);
+}
+
+.icon-bolt-yellow {
+  color: #ffaa00;
+  font-size: 1.8rem;
+  transform: rotate(15deg);
+}
+
+.modal-footer {
+  height: 60px;
+  background: linear-gradient(to bottom, #024e61, #01181f);
+  width: 100%;
+  margin-top: auto;
+}
+
+@media (max-width: 600px) {
+
+  .bundle-grid,
+  .offers-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card-recommended {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .card-right {
+    align-self: flex-end;
+  }
+}

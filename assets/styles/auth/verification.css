@@ -1,0 +1,200 @@
+/* --- Global Initializations --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.verification-container {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  position: relative;
+}
+
+/* --- Sisi Branding Kiri (Teks di Atas Sejajar) --- */
+.branding-side {
+  flex: 1.1;
+  background-color: #009bb4; 
+  position: relative;
+  display: flex;
+  align-items: flex-start; 
+  justify-content: flex-start;
+  padding-left: 10%;
+  padding-top: 130px; /* Sejajar dengan kotak kanan */
+  z-index: 1;
+}
+
+.title-wrapper h1 {
+  font-size: 4.2rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.2;
+  position: relative;
+  z-index: 5;
+  letter-spacing: -1px;
+}
+
+.left-wave-divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: -150px;
+  width: 300px;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.left-wave-divider svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* --- Sisi Form Kanan (Tengah Halaman) --- */
+.form-side {
+  flex: 0.9;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center; /* Kartu berada di tengah secara vertikal */
+  padding: 40px;
+  position: relative;
+  z-index: 3;
+}
+
+.form-wrapper {
+  width: 100%;
+  max-width: 460px;
+  display: flex;
+  flex-direction: column;
+}
+
+.verification-form {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+/* --- Kartu Input Kode OTP --- */
+.code-card-box {
+  background-color: #bde4fc;
+  padding: 50px 30px;
+  border-radius: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.code-card-box label {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.otp-input-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.otp-input {
+  width: 55px;
+  height: 65px;
+  border: 1px solid #d0d4d9;
+  border-radius: 12px;
+  background-color: #ffffff;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #333;
+  transition: all 0.2s ease;
+}
+
+.otp-input:focus {
+  outline: none;
+  border-color: #009bb4;
+  box-shadow: 0 0 0 3px rgba(0, 155, 180, 0.2);
+}
+
+/* --- Navigasi & Tombol --- */
+.action-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.btn-submit {
+  width: 60%;
+  padding: 12px 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(to right, #00b4cc, #004d61);
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-submit:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 77, 97, 0.25);
+}
+
+.helper-links {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.helper-links p {
+  font-size: 0.8rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.resend-link {
+  color: #008fa3;
+  text-decoration: none;
+}
+
+.back-link {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #005c70;
+  text-decoration: none;
+}
+
+.resend-link:hover, .back-link:hover {
+  text-decoration: underline;
+}
+
+/* --- Responsivitas Mobile --- */
+@media (max-width: 960px) {
+  .verification-container {
+    flex-direction: column;
+  }
+  .branding-side {
+    flex: 0.3;
+    padding: 40px 20px;
+    justify-content: center;
+  }
+  .title-wrapper h1 {
+    font-size: 2.5rem;
+    text-align: center;
+  }
+  .left-wave-divider { display: none; }
+  .form-side { flex: 1; padding: 40px 20px; }
+  .otp-input { width: 45px; height: 55px; }
+}

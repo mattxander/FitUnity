@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fit Unity - Subscription</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../../assets/styles/dashboard/subscription.css">
+</head>
+<body>
+
+  <div class="subs-wrapper">
+    
+    <header class="subs-header">
+      <button class="btn-close" id="closeBtn" title="Close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      
+      <h1>Subscription</h1>
+      
+      <svg class="header-wave" viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path fill="#ffffff" fill-opacity="1" d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z"></path>
+      </svg>
+    </header>
+
+    <main class="subs-content">
+      <h2 class="subs-title">Unlock your full potential</h2>
+
+      <div class="pricing-container">
+        
+        <div class="pricing-card free-card">
+          <h3>Free</h3>
+          <div class="price-box">
+            <span class="price-number">0</span>
+            <span class="price-unit">IDR/month</span>
+          </div>
+          <ul class="feature-list">
+            <li>Limited challenge</li>
+            <li>Basic workout tutorial</li>
+            <li>Normal XP</li>
+          </ul>
+          <button class="btn-plan current-plan" disabled>Your current plan</button>
+        </div>
+
+        <div class="pricing-card premium-card">
+          <h3>Basic</h3>
+          <div class="price-box">
+            <span class="price-number">18.000</span>
+            <span class="price-unit">IDR/month</span>
+          </div>
+          <ul class="feature-list">
+            <li>Extended challenge</li>
+            <li>Extended workout tutorial</li>
+            <li>Basic XP boost</li>
+            <li>Special avatar, frame & badge</li>
+          </ul>
+          <button class="btn-plan buy-plan" data-plan="basic">Buy now</button>
+        </div>
+
+        <div class="pricing-card premium-card center-bottom">
+          <h3>Premium</h3>
+          <div class="price-box">
+            <span class="price-number">30.000</span>
+            <span class="price-unit">IDR/month</span>
+          </div>
+          <ul class="feature-list">
+            <li>Premium workout tutorial</li>
+            <li>Unlock all features</li>
+            <li>Premium XP boost</li>
+            <li>Premium avatar, frame & badge</li>
+          </ul>
+          <button class="btn-plan buy-plan" data-plan="premium">Buy now</button>
+        </div>
+
+      </div>
+    </main>
+
+    <div class="subs-footer"></div>
+    <fu-alert id="fualert"></fu-alert>
+    <fu-modal id="fumodal"></fu-modal>
+  </div>
+
+  <script src="../../components/dashboard/subscription.js"></script>
+  <script src="../../components/Alert.js" defer></script>
+  <script src="../../components/Modal.js"></script>
+</body>
+</html>

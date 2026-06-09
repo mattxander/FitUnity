@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fit Unity - Settings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../../assets/styles/dashboard/settings.css">
+</head>
+<body>
+
+  <div class="settings-wrapper">
+    <header class="modal-header">
+      <button class="btn-close" id="closeBtn" aria-label="Close settings">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <svg class="header-wave" viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path fill="#ffffff" fill-opacity="1" d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z"></path>
+      </svg>
+    </header>
+
+    <main class="modal-body">
+      <h2 class="page-title">Settings</h2>
+      <hr class="divider">
+
+      <section class="settings-section">
+        <h3>Account</h3>
+        <div class="settings-list">
+          <a href="#" class="setting-item"><i class="fa-solid fa-gear"></i> Change Password</a>
+          <a href="#" class="setting-item"><i class="fa-solid fa-shield-halved"></i> Privacy</a>
+          <a href="../dashboard/subscription.html" class="setting-item"><i class="fa-solid fa-dollar-sign"></i> Subscription</a>
+        </div>
+      </section>
+
+      <section class="settings-section">
+        <h3>Application</h3>
+        <div class="settings-list">
+          <a href="#" class="setting-item"><i class="fa-regular fa-bell"></i> Notification</a>
+          <a href="#" class="setting-item"><i class="fa-solid fa-language"></i> Language</a>
+          
+          <div class="setting-item toggle-item" id="darkModeToggle">
+            <div>
+              <i class="fa-regular fa-moon"></i> Dark Mode
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="darkModeCheckbox">
+              <span class="slider round"></span>
+            </label>
+          </div>
+          
+          <a href="#" class="setting-item"><i class="fa-solid fa-volume-high"></i> Sound & Vibration</a>
+        </div>
+      </section>
+
+      <section class="settings-section">
+        <h3>Fit Unity</h3>
+        <div class="settings-list">
+          <a href="#" class="setting-item"><i class="fa-solid fa-circle-info"></i> About FitUnity</a>
+          <a href="#" class="setting-item"><i class="fa-regular fa-file-lines"></i> Terms & Conditions</a>
+          <a href="#" class="setting-item"><i class="fa-regular fa-circle-question"></i> Help & Support</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="modal-footer"></footer>
+  </div>
+
+  <script src="../../components/auth/settings.js"></script>
+</body>
+</html>

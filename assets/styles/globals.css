@@ -1,0 +1,27 @@
+:root {
+  /* light mode */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f9f9f9;
+  --bg-card: #ffffff;
+  --text-main: #333333;
+  --text-muted: #666666;
+  --border-color: #dddddd;
+  --wave-fill: #ffffff;
+}
+
+.dark-theme {
+  /* dark mode */
+  --bg-primary: #121212;
+  --bg-secondary: #1a1a1a;
+  --bg-card: #222222;
+  --text-main: #f0f0f0;
+  --text-muted: #b0b0b0;
+  --border-color: #333333;
+  --wave-fill: #121212;
+}
+
+body {
+  background-color: var(--bg-secondary);
+  color: var(--text-main);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}

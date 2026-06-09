@@ -1,0 +1,234 @@
+/* --- Global Initializations --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+.forgot-container {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  position: relative;
+}
+
+/* --- Left Accent Split Pane --- */
+.branding-side {
+  flex: 1.1;
+  background-color: #009bb4; 
+  position: relative;
+  display: flex;
+  align-items: flex-start; 
+  justify-content: flex-start;
+  padding-left: 10%;
+  padding-top: 130px;
+  z-index: 1;
+}
+
+.title-wrapper h1 {
+  font-size: 4.2rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.2;
+  position: relative;
+  z-index: 5;
+  letter-spacing: -1px;
+}
+
+.left-wave-divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: -150px;
+  width: 300px;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.left-wave-divider svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* --- Right Side Pane (Form) --- */
+.form-side {
+  flex: 0.9;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  padding: 40px;
+  position: relative;
+  z-index: 3;
+}
+
+.form-wrapper {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+}
+
+.weight-form {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+}
+
+.weight-heading {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* --- Ruler Component Styles --- */
+.ruler-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.ruler-pointer {
+  width: 0;
+  height: 0;
+  border-left: 14px solid transparent;
+  border-right: 14px solid transparent;
+  margin: 10px 0;
+}
+
+.pointer-down {
+  border-top: 22px solid #0c3643;
+}
+
+.pointer-up {
+  border-bottom: 22px solid #0c3643;
+}
+
+.ruler-window {
+  width: 100%;
+  max-width: 380px;
+  height: 90px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  position: relative;
+  /* Hide scrollbar */
+  scrollbar-width: none; 
+  -ms-overflow-style: none;
+  cursor: grab;
+}
+
+.ruler-window:active {
+  cursor: grabbing;
+}
+
+.ruler-window::-webkit-scrollbar {
+  display: none;
+}
+
+.ruler-track {
+  display: flex;
+  align-items: flex-end;
+  height: 100%;
+  /* Padding membuat angka awal dan akhir bisa ada di tengah */
+  padding: 0 190px; 
+}
+
+/* Tick marks styling */
+.tick {
+  width: 5px;
+  background-color: #009bb4;
+  margin: 0 7px; /* Jarak antar garis */
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+.tick.major {
+  height: 55px;
+  background-color: #0c3643;
+  position: relative;
+}
+
+.tick.minor {
+  height: 35px;
+  opacity: 0.6;
+}
+
+.tick-value {
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #0c3643;
+}
+
+/* Fade out effect on edges */
+.fade-overlay {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 80px;
+  pointer-events: none;
+}
+
+.fade-left {
+  left: 0;
+  background: linear-gradient(to right, #ffffff 10%, rgba(255,255,255,0));
+}
+
+.fade-right {
+  right: 0;
+  background: linear-gradient(to left, #ffffff 10%, rgba(255,255,255,0));
+}
+
+/* --- Action Button --- */
+.action-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.btn-submit {
+  width: 180px;
+  padding: 12px 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(to right, #00b4cc, #004d61);
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-submit:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 77, 97, 0.25);
+}
+
+/* --- Responsive Setting --- */
+@media (max-width: 960px) {
+  .forgot-container { flex-direction: column; }
+  .branding-side { flex: 0.3; padding: 40px 20px; justify-content: center; }
+  .title-wrapper h1 { font-size: 2.5rem; text-align: center; }
+  .left-wave-divider { display: none; }
+  .form-side { flex: 1; padding: 40px 20px; }
+  .ruler-track { padding: 0 50vw; }
+}

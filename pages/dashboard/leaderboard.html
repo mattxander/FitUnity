@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fit Unity - Leaderboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="../../assets/styles/dashboard/challenges.css">
+  <link rel="stylesheet" href="../../assets/styles/dashboard/leaderboard.css">
+</head>
+
+<body>
+
+  <div class="modal-wrapper">
+    <header class="modal-header">
+      <button class="btn-close" id="closeBtn"><i class="fa-solid fa-xmark"></i></button>
+      <svg class="header-wave" viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path fill="#ffffff" fill-opacity="1"
+          d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z">
+        </path>
+      </svg>
+    </header>
+
+    <main class="modal-body">
+      <h2 class="page-title">Leaderboard</h2>
+
+      <div class="tab-toggle" style="justify-content: center; margin-bottom: 20px;">
+        <button class="tab-btn active" id="lbBtnDaily">Daily</button>
+        <button class="tab-btn" id="lbBtnWeekly">Weekly</button>
+      </div>
+
+      <div class="leaderboard-card">
+        <div class="leaderboard-list">
+          <div class="lb-item">
+            <div class="lb-rank"><i class="fa-solid fa-medal" style="color: #FFD700;"></i></div>
+            <div class="lb-name">Darren</div>
+          </div>
+          <div class="lb-item">
+            <div class="lb-rank"><i class="fa-solid fa-medal" style="color: #C0C0C0;"></i></div>
+            <div class="lb-name">Matthew</div>
+          </div>
+          <div class="lb-item">
+            <div class="lb-rank"><i class="fa-solid fa-medal" style="color: #CD7F32;"></i></div>
+            <div class="lb-name">Ryan</div>
+          </div>
+          <div class="lb-item">
+            <div class="lb-rank num">4</div>
+            <div class="lb-name">Dexter</div>
+          </div>
+          <div class="lb-item">
+            <div class="lb-rank num">5</div>
+            <div class="lb-name">Richard</div>
+          </div>
+          <div class="lb-item">
+            <div class="lb-rank num">6</div>
+            <div class="lb-name">Wilbert</div>
+          </div>
+          <div class="lb-item">
+            <div class="lb-rank num">7</div>
+            <div class="lb-name">Dixon</div>
+          </div>
+          <div class="lb-item">
+            <div class="lb-rank num">8</div>
+            <div class="lb-name">Darien</div>
+          </div>
+          <div class="lb-item">
+            <div class="lb-rank num">9</div>
+            <div class="lb-name">Felix</div>
+          </div>
+          <div class="lb-item">
+            <div class="lb-rank num">10</div>
+            <div class="lb-name">Dimas</div>
+          </div>
+
+          <div class="lb-item"
+            style="border-top: 2px solid #009bb4; margin-top: 10px; padding-top: 15px; background: #f0fbfc;">
+            <div class="lb-rank num" style="font-size: 0.8rem; line-height: 1.2;">You<br><strong
+                style="font-size: 1.2rem; color: #000;">11</strong></div>
+            <div class="lb-name"><strong id="myLeaderboardName" style="font-size: 1.1rem;">User</strong></div>
+            <div class="lb-xp" style="margin-left:auto; font-weight:800; color: #009bb4;"><span
+                id="myLeaderboardXp">0</span> XP</div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="../../components/dashboard/leaderboard.js"></script>
+</body>
+
+</html>
