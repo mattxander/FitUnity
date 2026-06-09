@@ -265,8 +265,7 @@ body {
   text-decoration: underline;
 }
 
-/* --- Mobile Responsiveness Adjustments --- */
-@media (max-width: 960px) {
+@media (max-width: 600px) {
   .signup-container {
     flex-direction: column;
   }

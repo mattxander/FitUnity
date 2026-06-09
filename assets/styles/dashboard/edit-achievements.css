@@ -224,7 +224,7 @@ body {
   background-color: #d500f9;
 }
 
-@media (max-width: 500px) {
+@media (max-width: 600px) {
   .owned-grid {
     grid-template-columns: repeat(2, 1fr);
   }

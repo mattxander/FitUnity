@@ -22,13 +22,14 @@ body {
 /* --- Sisi Branding Kiri (Teks di Atas Sejajar) --- */
 .branding-side {
   flex: 1.1;
-  background-color: #009bb4; 
+  background-color: #009bb4;
   position: relative;
   display: flex;
-  align-items: flex-start; 
+  align-items: flex-start;
   justify-content: flex-start;
   padding-left: 10%;
-  padding-top: 130px; /* Sejajar dengan kotak kanan */
+  padding-top: 130px;
+  /* Sejajar dengan kotak kanan */
   z-index: 1;
 }
 
@@ -64,7 +65,8 @@ body {
   background-color: #ffffff;
   display: flex;
   justify-content: center;
-  align-items: center; /* Kartu berada di tengah secara vertikal */
+  align-items: center;
+  /* Kartu berada di tengah secara vertikal */
   padding: 40px;
   position: relative;
   z-index: 3;
@@ -176,25 +178,38 @@ body {
   text-decoration: none;
 }
 
-.resend-link:hover, .back-link:hover {
+.resend-link:hover,
+.back-link:hover {
   text-decoration: underline;
 }
 
-/* --- Responsivitas Mobile --- */
-@media (max-width: 960px) {
+@media (max-width: 600px) {
   .verification-container {
     flex-direction: column;
   }
+
   .branding-side {
     flex: 0.3;
     padding: 40px 20px;
     justify-content: center;
   }
+
   .title-wrapper h1 {
     font-size: 2.5rem;
     text-align: center;
   }
-  .left-wave-divider { display: none; }
-  .form-side { flex: 1; padding: 40px 20px; }
-  .otp-input { width: 45px; height: 55px; }
+
+  .left-wave-divider {
+    display: none;
+  }
+
+  .form-side {
+    flex: 1;
+    padding: 40px 20px;
+  }
+
+  .otp-input {
+    width: 45px;
+    height: 55px;
+  }
 }

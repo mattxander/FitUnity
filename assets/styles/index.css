@@ -7,7 +7,8 @@
 body {
   font-family: 'Poppins', sans-serif;
   height: 100vh;
-  overflow: hidden;
+  overflow-x: hidden;
+  overflow-y: auto;
   background-color: #0c0f12;
 }
 
@@ -20,7 +21,7 @@ body {
 
 /* gym image */
 .hero-image-side {
-  flex: 1.1; /* Takes slightly more than half the width */
+  flex: 1.1; 
   background: url('../images/gym.png') center/cover no-repeat;
   position: relative;
 }
@@ -31,18 +32,20 @@ body {
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba(0, 0, 0, 0.25); /* Adds deep tone contrast to match design */
+  background: rgba(0, 0, 0, 0.25); 
 }
 
+/* --- PERBAIKAN WAVE DIVIDER --- */
 .wave-divider {
   position: absolute;
   top: 0;
   bottom: 0;
-  left: 45%;
+  left: 55%; /* Digeser agar pas di perbatasan flex 1.1 dan 0.9 */
   width: 15%;
   height: 100%;
   z-index: 2;
   pointer-events: none;
+  transform: translateX(-100%); /* Menarik wave ke kiri agar tidak menutupi teks */
 }
 
 .wave-divider svg {
@@ -50,9 +53,11 @@ body {
   height: 100%;
 }
 
+/* --- PERBAIKAN CONTENT SIDE --- */
 .content-side {
   flex: 0.9;
-  background: linear-gradient(135deg, #e3f6f9 0%, #cbeff4 100%);
+  /* Warna diubah menjadi solid agar menyatu mulus dengan ujung wave SVG (#e0f4f7) */
+  background: #e0f4f7; 
   display: flex;
   justify-content: center;
   align-items: center;
@@ -68,6 +73,7 @@ body {
   max-width: 400px;
   padding: 20px;
   text-align: center;
+  margin-left: 5%; /* Memberikan jarak napas agar tidak menempel dengan wave */
 }
 
 .logo-container {
@@ -133,17 +139,51 @@ body {
   transform: translateY(1px);
 }
 
-@media (max-width: 900px) {
+@media (max-width: 600px) {
   .landing-container {
-    flex-direction: column;
+    display: flex;
+    flex-direction: column; 
+    min-height: 100vh;
+    overflow-y: auto;
   }
+
   .hero-image-side {
-    flex: 1;
+    flex: 0.45;
+    width: 100%;
+    background-position: center center; 
   }
+
   .content-side {
-    flex: 1;
+    flex: 0.55;
+    width: 100%;
+    padding: 30px 20px; 
   }
+
+  .brand-wrapper {
+    margin-left: 0; 
+    padding: 0;
+    margin-top: 10px;
+  }
+
+  .logo-container {
+    margin-bottom: 25px; 
+  }
+  
+  .logo-icon {
+    width: 85px; 
+    height: 85px;
+    margin-bottom: 5px;
+  }
+
+  .brand-name {
+    font-size: 2.6rem;
+  }
+
+  .cta-container {
+    gap: 15px;
+  }
+
   .wave-divider {
-    display: none;
+    display: none; 
   }
 }

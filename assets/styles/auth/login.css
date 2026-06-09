@@ -237,8 +237,7 @@ body {
   text-decoration: underline;
 }
 
-/* --- Mobile Responsiveness Adjustments --- */
-@media (max-width: 960px) {
+@media (max-width: 600px) {
   .login-container {
     flex-direction: column;
   }

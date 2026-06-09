@@ -398,7 +398,6 @@ button {
   background: #991c99;
 }
 
-/* Responsive adjustments */
 @media (max-width: 600px) {
   .category-card {
     flex-direction: column;

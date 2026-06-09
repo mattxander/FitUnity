@@ -521,7 +521,7 @@ button {
   font-size: 1.2rem;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 600px) {
   .profile-stats-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
